@@ -1,21 +1,21 @@
-# Written by Switchboard's release workflow for v0.24.1; do not edit by hand.
+# Written by Switchboard's release workflow for v0.24.2; do not edit by hand.
 class Switchboard < Formula
   desc "Local dashboard for your Claude Code and Codex sessions"
   homepage "https://github.com/tinyrobotcompany/Switchboard"
-  version "0.24.1"
+  version "0.24.2"
   license "Apache-2.0"
 
   depends_on :macos
   depends_on "tmux"
 
   on_arm do
-    url "https://github.com/tinyrobotcompany/Switchboard/releases/download/v0.24.1/switchboard-0.24.1-macos-arm64.tar.gz"
-    sha256 "58f41a00d2f786dff488fbe8bd7036782a1c374098cb6d039f223df49742dc8b"
+    url "https://github.com/tinyrobotcompany/Switchboard/releases/download/v0.24.2/switchboard-0.24.2-macos-arm64.tar.gz"
+    sha256 "f8ca6368b0352b2a19462132c6e6fdd71ee8850b0e7087269db4759aa3951b06"
   end
 
   on_intel do
-    url "https://github.com/tinyrobotcompany/Switchboard/releases/download/v0.24.1/switchboard-0.24.1-macos-x64.tar.gz"
-    sha256 "76c18386f941d1fd503ee06c9b7d9a202c36b6372ba54293edddd0717176bc10"
+    url "https://github.com/tinyrobotcompany/Switchboard/releases/download/v0.24.2/switchboard-0.24.2-macos-x64.tar.gz"
+    sha256 "db53e744ccbf886fb4a60ddc75c7d6c7f67aa549685ff65226e71c7693d4e197"
   end
 
   def install
