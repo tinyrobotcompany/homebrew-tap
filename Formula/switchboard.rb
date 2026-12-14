@@ -1,31 +1,31 @@
-# Written by Switchboard's release workflow for v0.46.0; do not edit by hand.
+# Written by Switchboard's release workflow for v0.47.0; do not edit by hand.
 class Switchboard < Formula
   desc "Local dashboard for your Claude Code and Codex sessions"
   homepage "https://github.com/tinyrobotcompany/Switchboard"
-  version "0.46.0"
+  version "0.47.0"
   license "Apache-2.0"
 
   depends_on "tmux"
 
   on_macos do
     on_arm do
-      url "https://github.com/tinyrobotcompany/Switchboard/releases/download/v0.46.0/switchboard-0.46.0-macos-arm64.tar.gz"
-      sha256 "8cb820d9956d613f5809b895e6080cb1737ee7d20e4831e21e5ecf5d40cf23c1"
+      url "https://github.com/tinyrobotcompany/Switchboard/releases/download/v0.47.0/switchboard-0.47.0-macos-arm64.tar.gz"
+      sha256 "96891e32190361a5bc9f30534198669492f37341d428e5a04757c3b120ebf45a"
     end
     on_intel do
-      url "https://github.com/tinyrobotcompany/Switchboard/releases/download/v0.46.0/switchboard-0.46.0-macos-x64.tar.gz"
-      sha256 "6dd56db02df0247477b6929d88a8effd11cb667a48b33bb3c6849bfba932aba0"
+      url "https://github.com/tinyrobotcompany/Switchboard/releases/download/v0.47.0/switchboard-0.47.0-macos-x64.tar.gz"
+      sha256 "ea3e20947ff7d89b760db6c37116c7bade378f412223f05efe80dc6a6d10ba4b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tinyrobotcompany/Switchboard/releases/download/v0.46.0/switchboard-0.46.0-linux-arm64.tar.gz"
-      sha256 "77607e3f1c7641a6e591b591b5fb84aa15b2c73e46750dc4f902a8bccb2f814c"
+      url "https://github.com/tinyrobotcompany/Switchboard/releases/download/v0.47.0/switchboard-0.47.0-linux-arm64.tar.gz"
+      sha256 "918b04793974cd8ef165a96b82a25ab76c4903936716fe2da818c9c8ecbaabf7"
     end
     on_intel do
-      url "https://github.com/tinyrobotcompany/Switchboard/releases/download/v0.46.0/switchboard-0.46.0-linux-x64.tar.gz"
-      sha256 "67ca823792bcf311607f21fce336a575d629f169bd7f37b11965e65088067c14"
+      url "https://github.com/tinyrobotcompany/Switchboard/releases/download/v0.47.0/switchboard-0.47.0-linux-x64.tar.gz"
+      sha256 "283d83cdb4c38a2b501e475c96c91f8ee5e358bc5e9e1ef5baf2b74fadf02e88"
     end
   end
 
